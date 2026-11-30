@@ -50,7 +50,7 @@
       <WarningLevel>Level3</WarningLevel>
       <!-- doctest.h es codigo vendorizado; no se rompe el build por sus avisos. -->
       <TreatWarningAsError>false</TreatWarningAsError>
-      <LanguageStandard>stdcpp23</LanguageStandard>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
       <ConformanceMode>true</ConformanceMode>
       <ExceptionHandling>Sync</ExceptionHandling>
       <SDLCheck>true</SDLCheck>
